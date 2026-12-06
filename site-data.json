@@ -92,6 +92,19 @@
     ],
     "sub": "power-tools"
    }
+  ],
+  "c2": [
+   {
+    "id": "mxbsathpfiyj",
+    "name": "Combination pliers",
+    "desc": "7\" / 180 mm",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbsathpfiyj-0-mxbsbhzx.jpg"
+    ],
+    "sub": "hand-tools"
+   }
   ]
  },
  "brands": [
