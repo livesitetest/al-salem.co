@@ -9,7 +9,8 @@
   "hours_ar": "الأثنين الي السبت، 9:00 ص – 10:00 م"
  },
  "img": {
-  "about": "images/about-mx1syjja.jpg"
+  "about": "images/about-mx1syjja.jpg",
+  "brand-durmiri": "images/brand-durmiri-mxbqi2ov.png"
  },
  "products": {
   "c1": [
@@ -124,5 +125,11 @@
     "sub": "drills"
    }
   ]
- }
+ },
+ "brands": [
+  [
+   "Durmiri",
+   "Durmiri products."
+  ]
+ ]
 }
