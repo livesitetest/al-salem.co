@@ -181,6 +181,50 @@
      "images/p-mxbv4j19g65r-0-mxbv5ftr.jpg"
     ],
     "sub": "hand-tools"
+   },
+   {
+    "id": "mxbv9qdwpjjb",
+    "name": "4 Pcs circlip pliers set",
+    "desc": "4 Pcs circlip pliers set 7\", 2 × 180° and 2 × 90°",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbv9qdwpjjb-0-mxbvfxij.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxbvc9xqj4h8",
+    "name": "Slotted screwdriver",
+    "desc": "Slotted screwdriver 6 × 125 mm, magnetic",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbvc9xqj4h8-0-mxbvg0bh.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxbvdj08m5yv",
+    "name": "Phillips screwdriver",
+    "desc": "Phillips screwdriver PH2 × 125 mm, magnetic",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbvdj08m5yv-0-mxbvg3ap.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxbvexnx0j37",
+    "name": "Go-through slotted screwdriver",
+    "desc": "Go-through slotted screwdriver 6 × 100 mm",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbvexnx0j37-0-mxbvg699.jpg"
+    ],
+    "sub": "hand-tools"
    }
   ]
  },
