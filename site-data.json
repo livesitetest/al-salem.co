@@ -148,6 +148,28 @@
      "images/p-mxbuzyih8yi3-0-mxbv12yo.jpg"
     ],
     "sub": "hand-tools"
+   },
+   {
+    "id": "mxbv1qobircb",
+    "name": "Slip joint pliers",
+    "desc": "Slip joint pliers 8\" / 200 mm, clamping 5-30 mm",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbv1qobircb-0-mxbv41pb.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxbv2wui98z5",
+    "name": "Slip joint pliers",
+    "desc": "Slip joint pliers 10\" / 250 mm, clamping 8-40 mm",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbv2wui98z5-0-mxbv44jx.jpg"
+    ],
+    "sub": "hand-tools"
    }
   ]
  },
