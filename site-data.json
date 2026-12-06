@@ -115,6 +115,39 @@
      "images/p-mxbusdmj5159-0-mxbutf5c.jpg"
     ],
     "sub": "hand-tools"
+   },
+   {
+    "id": "mxbuwvpnkkpi",
+    "name": "Long nose pliers",
+    "desc": "Long nose pliers 6\" / 160 mm",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbuwvpnkkpi-0-mxbv0x2o.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxbuyheqp482",
+    "name": "Diagonal cutting pliers",
+    "desc": "Diagonal cutting pliers 7\" / 180 mm",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbuyheqp482-0-mxbv107b.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxbuzyih8yi3",
+    "name": "3 Pcs pliers set",
+    "desc": "3 Pcs pliers set 8\" combination, 6\" long nose, 6\" diagonal",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxbuzyih8yi3-0-mxbv12yo.jpg"
+    ],
+    "sub": "hand-tools"
    }
   ]
  },
