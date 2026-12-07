@@ -314,6 +314,30 @@
     ],
     "sub": "hand-tools"
    }
+  ],
+  "c4": [
+   {
+    "id": "mxd0dp96dtcg",
+    "name": "Combination Plier",
+    "desc": "Combination Plier AH1403540-200",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd0dp96dtcg-0-mxd0vp39.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd0f2fzvasu",
+    "name": "Diagonal Side Cutter Plier",
+    "desc": "Diagonal Side Cutter PlierAH1401540-150",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd0f2fzvasu-0-mxd0vsg5.webp"
+    ],
+    "sub": "hand-tools"
+   }
   ]
  },
  "brands": [
