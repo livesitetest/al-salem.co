@@ -425,6 +425,39 @@
      "images/p-mxd1k97mt9l6-0-mxd1ljoj.webp"
     ],
     "sub": "hand-tools"
+   },
+   {
+    "id": "mxd1m44hh3lq",
+    "name": "Mini Round Nose Plier",
+    "desc": "Mini Round Nose Plier AH1437545-115F",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd1m44hh3lq-0-mxd1pius.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd1nkqlrz9w",
+    "name": "Internal Ring Bent Nose Plier",
+    "desc": "Internal Ring Bent Nose Plier AH1115340-204",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd1nkqlrz9w-0-mxd1pls4.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd1opczcozt",
+    "name": "Metal Type Locking Plier",
+    "desc": "Metal Type Locking Plier AH0039730-10",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd1opczcozt-0-mxd1pod6.webp"
+    ],
+    "sub": "hand-tools"
    }
   ]
  },
