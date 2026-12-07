@@ -337,6 +337,39 @@
      "images/p-mxd0f2fzvasu-0-mxd0vsg5.webp"
     ],
     "sub": "hand-tools"
+   },
+   {
+    "id": "mxd0y3k3zejd",
+    "name": "Tower Pincer Plier",
+    "desc": "Tower Pincer Plier AH1230240-8",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd0y3k3zejd-0-mxd124lr.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd0z3bkk0m3",
+    "name": "Screwdriver Set 18 Pcs",
+    "desc": "Screwdriver Set 18 Pcs AH148078-18",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd0z3bkk0m3-0-mxd1277o.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd11jr4ujly",
+    "name": "High-pressure Washer",
+    "desc": "High-pressure Washer DW20090",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd11jr4ujly-0-mxd12aaa.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
