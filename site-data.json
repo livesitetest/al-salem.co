@@ -589,6 +589,39 @@
      "images/p-mxd25otng4os-0-mxd277l8.webp"
     ],
     "sub": "hand-tools"
+   },
+   {
+    "id": "mxd2uiy268fw",
+    "name": "Revolving Punch Plier",
+    "desc": "Revolving Punch Plier AH1246240-8",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd2uiy268fw-0-mxd2wzfp.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd2vncschx8",
+    "name": "Wire Striper Plier",
+    "desc": "Wire Striper Plier AH1412540-160",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd2vncschx8-0-mxd2x2ci.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd2wk3v8knj",
+    "name": "Locking Plier Straight Jaw TPR Handle",
+    "desc": "Locking Plier Straight Jaw TPR Handle AH1139775-10",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd2wk3v8knj-0-mxd2x4xf.webp"
+    ],
+    "sub": "hand-tools"
    }
   ]
  },
