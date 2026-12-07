@@ -458,6 +458,137 @@
      "images/p-mxd1opczcozt-0-mxd1pod6.webp"
     ],
     "sub": "hand-tools"
+   },
+   {
+    "id": "mxd1rlfdsshy",
+    "name": "Groove Joint Plier A4",
+    "desc": "Groove Joint Plier A4 AH1233240-10",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd1rlfdsshy-0-mxd26db3.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd1v7fz18iu",
+    "name": "Mini Long Needle Nose Plier",
+    "desc": "Mini Long Needle Nose Plier AH1437546-150G",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd1v7fz18iu-0-mxd26fy2.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd1wb2jmsm4",
+    "name": "External Ring Bent Nose Plier",
+    "desc": "External Ring Bent Nose Plier AH1116340-204",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd1wb2jmsm4-0-mxd26isi.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd1xunum65a",
+    "name": "C-Type Locking Plier  ",
+    "desc": "C-Type Locking Plier  AH0039732-11",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd1xunum65a-0-mxd26lk4.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd1ypg6xjr1",
+    "name": "Groove Joint Plier A5",
+    "desc": "Groove Joint Plier A5 AH1233240-12",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd1ypg6xjr1-0-mxd26orc.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd1zsz1wems",
+    "name": "Mini Long Bent Nose Plier",
+    "desc": "Mini Long Bent Nose Plier AH1437547-150H",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd1zsz1wems-0-mxd26r8r.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd20mvf6lss",
+    "name": "Heavy Duty Diagonal Cutting Piler",
+    "desc": "Heavy Duty Diagonal Cutting Piler AH1404540-185-D",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd20mvf6lss-0-mxd26txi.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd21qrwff3n",
+    "name": "Mini Combination Plier",
+    "desc": "Mini Combination Plier AH1437548-115I",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd21qrwff3n-0-mxd26wjf.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd22sl0552p",
+    "name": "End Cutter Plier",
+    "desc": "End Cutter Plier AH1402540-150",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd22sl0552p-0-mxd26z59.jpg"
+    ]
+   },
+   {
+    "id": "mxd23m3o8ec0",
+    "name": "Mini Diagonal Plier",
+    "desc": "Mini Diagonal Plier AH1437541-115B",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd23m3o8ec0-0-mxd271o8.webp"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd24r5yjcc0",
+    "name": "Snip Nose Plier",
+    "desc": "Snip Nose Plier AH1406540-150",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd24r5yjcc0-0-mxd274im.jpg"
+    ],
+    "sub": "hand-tools"
+   },
+   {
+    "id": "mxd25otng4os",
+    "name": "Mini Long Nose Plier",
+    "desc": "Mini Long Nose Plier AH1437540-115A",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd25otng4os-0-mxd277l8.webp"
+    ],
+    "sub": "hand-tools"
    }
   ]
  },
