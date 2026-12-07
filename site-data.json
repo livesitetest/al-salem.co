@@ -370,6 +370,39 @@
      "images/p-mxd11jr4ujly-0-mxd12aaa.png"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxd140mvh3ud",
+    "name": "High-pressure Washer",
+    "desc": "High-pressure Washer DW20123",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd140mvh3ud-0-mxd177g9.png"
+    ],
+    "sub": "power-tools"
+   },
+   {
+    "id": "mxd157h05gy7",
+    "name": "High-pressure Washer",
+    "desc": "High-pressure Washer DW-LP318-1400A",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd157h05gy7-0-mxd17aqm.png"
+    ],
+    "sub": "power-tools"
+   },
+   {
+    "id": "mxd16ezojozi",
+    "name": "High-pressure Washer",
+    "desc": "High-pressure Washer DW-LP307-1400A",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxd16ezojozi-0-mxd17dve.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
