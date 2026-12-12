@@ -768,6 +768,17 @@
      "images/p-mxkh1a00d38u-0-mxkh2098.png"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkh3p1tldnn",
+    "name": "CT13500-180S",
+    "desc": "Rated power \t2200 W\nRated speed \t8500 minˉ¹\nAmperage at voltage 220-230 V \t10 A\nSpindle thread \tM14\nMax. Ø of cutting disc \t180 mm\nMax. Ø of grinding disc \t180 mm\nMax. Ø of rubber sanding plate \t180 mm\nMax. Ø of circular wire brush \t100 mm\nMax. Ø of cup wire brush \t100 mm\nWeight \t5,2 kg ",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkh3p1tldnn-0-mxkh4fkz.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
