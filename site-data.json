@@ -713,6 +713,17 @@
      "images/p-mxkfhh1yz0la-0-mxkfi0cp.png"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkfjzvjhsj2",
+    "name": "CT10032",
+    "desc": "Rated power \t1050 W\nAmperage at voltage 220-230 V \t4.9 A\nNo-load speed (gear I / II) \t0-900 / 0-2500 minˉ¹\nImpact rate (gear I / II) \t0-14400 / 0-40000 minˉ¹\nChuck type \tGear rim chuck\nChuck tightening range \t3-16 mm\nDrilling output in concrete \t20 / 16 mm\nDrilling output in steel \t13/13 mm\nDrilling output in wood \t40 / 30 mm\nWeight \t3,4 kg",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkfjzvjhsj2-0-mxkfkuvq.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
