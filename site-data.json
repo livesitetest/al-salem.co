@@ -691,6 +691,17 @@
     ],
     "sub": "power-tools",
     "spin": []
+   },
+   {
+    "id": "mxkfcj3jgbng",
+    "name": "CT10129C",
+    "desc": "Rated power \t750 W\nAmperage at voltage 220-230 V \t3.5 A\nNo-load speed \t0-2800 minˉ¹\nImpact rate \t0-44800 minˉ¹\nChuck type \tKeyless lock\nChuck tightening range \t2-13 mm\nDrilling output in concrete \t16 mm\nDrilling output in steel \t13 mm\nDrilling output in wood \t30 mm\nWeight \t1,9 kg ",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkfcj3jgbng-0-mxkfdtyx.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
