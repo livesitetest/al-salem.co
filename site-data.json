@@ -779,6 +779,17 @@
      "images/p-mxkh3p1tldnn-0-mxkh4fkz.png"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkha3wtp8tm",
+    "name": "CT19042K",
+    "desc": "Rated power \t2000 W\nAmperage at voltage 220-230 V \t8.2 A\nTemperature (stage I / II / III) \t50 / 50-650 / 50-650 °C\nAir flow (stage I / II / III) \t600 / 300 / 600 l/min\nWeight \t0,68 kg",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkha3wtp8tm-0-mxkhaklm.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
