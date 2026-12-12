@@ -924,6 +924,17 @@
      "images/p-mxkioqoma0hw-0-mxkipfpm.webp"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkj3jb8qohf",
+    "name": "PRO GWS 2200",
+    "desc": "Rated input power\n2200 W\nNo-load speed\n6,500 – 6,500 rpm\nDisc diameter\n230 mm\nVoltage, electrical\n230 V\nGrinding spindle thread\nM14\nMain handle\nBarrel\n",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkj3jb8qohf-0-mxkj4qc5.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
