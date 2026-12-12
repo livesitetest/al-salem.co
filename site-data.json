@@ -913,6 +913,17 @@
      "images/p-mxkimwfssc56-0-mxkinsq3.webp"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkioqoma0hw",
+    "name": "PRO GWS 9-125",
+    "desc": "Rated input power\n900 W\nNo-load speed\n11,000 rpm\nDisc diameter\n125 mm\nVoltage, electrical\n230 V\nPower output\n450 W\nGrinding spindle thread\nM14\nWeight\n1.9 kg\nSwitch\nLockable Switch\n",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkioqoma0hw-0-mxkipfpm.webp"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
