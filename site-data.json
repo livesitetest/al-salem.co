@@ -902,6 +902,17 @@
      "images/p-mxkiekl78v5l-0-mxkif5xn.webp"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkimwfssc56",
+    "name": "PRO GWS 1400",
+    "desc": "Rated input power\n1400 W\nNo-load speed\n11,800 rpm\nDisc diameter\n125 mm\nVoltage, electrical\n230 V\nPower output\n820 W\nGrinding spindle thread\nM14\nMain handle\nBarrel\n",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkimwfssc56-0-mxkinsq3.webp"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
