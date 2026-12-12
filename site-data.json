@@ -686,11 +686,11 @@
     "desc": "Rated power \t2000 W\nAmperage at voltage 220-230 V \t10 A\nNo-load speed \t4500 minˉ¹\nMin. / max. Ø of circular saw blade \t230 / 235 mm\nBore Ø of circular saw blade \t30 mm\nMax. thickness of circular saw blade \t2,4 mm\nMax. cutting depth at 90° \t85 mm\nMax. cutting depth at 45° \t60 mm\nWeight \t7,6 kg",
     "name_ar": "",
     "desc_ar": "",
-    "imgs": [],
+    "imgs": [
+     "images/p-mxkf0o179qql-0-mxkf2xl3.png"
+    ],
     "sub": "power-tools",
-    "spin": [
-     "images/s-mxkf0o179qql-0-mxkf1fmh.png"
-    ]
+    "spin": []
    }
   ]
  },
