@@ -857,6 +857,19 @@
     ],
     "sub": "measuring"
    }
+  ],
+  "c6": [
+   {
+    "id": "mxki5toh3ph1",
+    "name": "PRO GSB 16 RE",
+    "desc": "Rated input power\n750 W\nNo-load speed, 1st gear\n0 – 3,250 rpm\nWeight\n1.8 kg\nImpact rate at no-load speed\n0 – 48,500 bpm\nRated torque\n2.1 Nm\nChuck capacity, min./max.\n1.5 – 13 mm\n",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxki5toh3ph1-0-mxki6kff.png"
+    ],
+    "sub": "power-tools"
+   }
   ]
  },
  "brands": [
