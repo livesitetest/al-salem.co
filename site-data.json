@@ -812,6 +812,17 @@
      "images/p-mxkhh5w4pjz8-0-mxkhhmty.png"
     ],
     "sub": "measuring"
+   },
+   {
+    "id": "mxkhkxu8i42k",
+    "name": "CT44051",
+    "desc": "Voltage AC: max volt \t600 V\nVoltage AC: max resolution \t1000 mV\nVoltage DC: max volt \t600 V\nVoltage DC: max resolution \t0,1 mV\nCurrent DC: max amps \t10 A\nCurrent DC: max resolution \t1 µA\nResistance: max resistance \t20 MΩ\nResistance: max resolution \t0,1 Ω\nWeight \t0,22 kg",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkhkxu8i42k-0-mxkhm7ss.png"
+    ],
+    "sub": "measuring"
    }
   ]
  },
