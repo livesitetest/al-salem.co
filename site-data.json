@@ -869,6 +869,17 @@
      "images/p-mxki5toh3ph1-0-mxki6kff.png"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxki88ewxjdr",
+    "name": "PRO GDS 18V-1600 HC",
+    "desc": "Battery voltage\n18.0 V\nTorque, max.\n1,600 Nm\nNo-load speed\n0-800 rpm\nTool holder\n3/4'' Square\nBreakaway torque, max.\n2,200 Nm\n",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxki88ewxjdr-0-mxki8qlz.webp"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
