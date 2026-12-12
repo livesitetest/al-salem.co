@@ -834,6 +834,17 @@
      "images/p-mxkhqxcca5kt-0-mxkhraqe.png"
     ],
     "sub": "measuring"
+   },
+   {
+    "id": "mxkhsgedcc77",
+    "name": "CT44053",
+    "desc": "Voltage AC: max volt \t600 V\nVoltage AC: max resolution \t1 mV\nVoltage DC: max volt \t600 V\nVoltage DC: max resolution \t0,1 mV\nCurrent AC: max amps \t600 A\nCurrent AC: max resolution \t1 mA\nResistance: max resistance \t20 MΩ\nResistance: max resolution \t0,1 Ω\nPliers opening \t25 mm ",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkhsgedcc77-0-mxkhsvpm.png"
+    ],
+    "sub": "measuring"
    }
   ]
  },
