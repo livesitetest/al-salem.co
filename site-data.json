@@ -757,6 +757,17 @@
      "images/p-mxkgyul43fsy-0-mxkgzror.png"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkh1a00d38u",
+    "name": "CT13676-125RSC",
+    "desc": "Rated power \t1300 W\nRated speed \t11000 minˉ¹\nAmperage at voltage 220-230 V \t5.5 A\nSpindle thread \tM14\nMax. Ø of cutting disc \t125 mm\nMax. Ø of grinding disc \t125 mm\nMax. Ø of rubber sanding plate \t125 mm\nMax. Ø of circular wire brush \t75 mm\nMax. Ø of cup wire brush \t75 mm\nWeight \t2,42 kg",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkh1a00d38u-0-mxkh2098.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
