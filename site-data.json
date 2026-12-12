@@ -724,6 +724,17 @@
      "images/p-mxkfjzvjhsj2-0-mxkfkuvq.png"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkfoihsim7y",
+    "name": "CT12018",
+    "desc": "Rated power \t900 W\nTool holder \t1/2\" square\nMax. torque \t320 Nm",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkfoihsim7y-0-mxkfvog7.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
