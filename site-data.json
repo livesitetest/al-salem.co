@@ -735,6 +735,28 @@
      "images/p-mxkfoihsim7y-0-mxkfvog7.png"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkgvzhlh396",
+    "name": "CT13501-115R",
+    "desc": "Rated power \t650 W\nRated speed \t11000 minˉ¹\nAmperage at voltage 220-230 V \t3 A\nSpindle thread \tM14\nMax. Ø of cutting disc \t115 mm\nMax. Ø of grinding disc \t115 mm\nMax. Ø of rubber sanding plate \t115 mm\nMax. Ø of circular wire brush \t75 mm\nMax. Ø of cup wire brush \t75 mm\nWeight \t1,8 kg ",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkgvzhlh396-0-mxkgzot5.png"
+    ],
+    "sub": "power-tools"
+   },
+   {
+    "id": "mxkgyul43fsy",
+    "name": "CT13502-115R",
+    "desc": "Rated power \t1010 W\nRated speed \t11000 minˉ¹\nAmperage at voltage 220-230 V \t4.5 A\nSpindle thread \tM14\nMax. Ø of cutting disc \t115 mm\nMax. Ø of grinding disc \t115 mm\nMax. Ø of rubber sanding plate \t115 mm\nMax. Ø of circular wire brush \t75 mm\nMax. Ø of cup wire brush \t75 mm\nWeight \t2 kg ",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkgyul43fsy-0-mxkgzror.png"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
