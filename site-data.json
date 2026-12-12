@@ -790,6 +790,28 @@
      "images/p-mxkha3wtp8tm-0-mxkhaklm.png"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkhg5oh3a3t",
+    "name": "CT44028",
+    "desc": "Measuring range \t0,05-40 m\nMeasuring accuracy \t±2 mm\nTime of single measurement \t0,25 s\nLaser type \t650 Nm\nLaser class \tII, <1 mW\nOperating temperature range \t0 ... +40 °C\nStorage temperature range \t-20 ... +65 °C\nBattery type \t2 x 1,5V ААА\nBattery life \t(approximatelly):\n- single measurements \t>5000\n- continuous measurements \t>90 min\nWeight \t0,089 kg",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkhg5oh3a3t-0-mxkhhjxm.png"
+    ],
+    "sub": "measuring"
+   },
+   {
+    "id": "mxkhh5w4pjz8",
+    "name": "CT44034",
+    "desc": "Measuring range \t0,05-80 m\nMeasuring accuracy \t±2 mm\nTime of single measurement \t0,25 s\nLaser type \t650 Nm\nLaser class \tII, <1 mW\nOperating temperature range \t0 ... +40 °C\nStorage temperature range \t-20 ... +65 °C\nBattery type \t2 x 1,5V ААА\nBattery life \t(approximatelly):\n- single measurements \t>5000\n- continuous measurements \t>90 min\nWeight \t0,107 kg ",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkhh5w4pjz8-0-mxkhhmty.png"
+    ],
+    "sub": "measuring"
    }
   ]
  },
