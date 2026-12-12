@@ -13,7 +13,18 @@
   "brand-durmiri": "images/brand-durmiri-mxbqi2ov.png"
  },
  "products": {
-  "c1": [],
+  "c1": [
+   {
+    "id": "mxkhuzuf4fpl",
+    "name": "COMING SOON",
+    "desc": "",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkhuzuf4fpl-0-mxkhwemb.jpg"
+    ]
+   }
+  ],
   "c8": [
    {
     "id": "mxbqs4qkzic5",
