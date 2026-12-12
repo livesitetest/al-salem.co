@@ -880,6 +880,17 @@
      "images/p-mxki88ewxjdr-0-mxki8qlz.webp"
     ],
     "sub": "power-tools"
+   },
+   {
+    "id": "mxkiacezwgyv",
+    "name": "PRO GSB 183-LI",
+    "desc": "Battery voltage\n18.0 V\nTorque (soft/hard/max.)\n21/56/60 Nm\nNo-load speed (1st gear / 2nd gear)\n0 – 440 / 0 – 1,650 rpm\nChuck type\nKeyless chuck\nWeight incl. battery\n1.5 kg\nChuck capacity, min./max.\n1.5 / 13 mm\n",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkiacezwgyv-0-mxkib521.webp"
+    ],
+    "sub": "power-tools"
    }
   ]
  },
