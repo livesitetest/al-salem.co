@@ -823,6 +823,17 @@
      "images/p-mxkhkxu8i42k-0-mxkhm7ss.png"
     ],
     "sub": "measuring"
+   },
+   {
+    "id": "mxkhqxcca5kt",
+    "name": "CT44037",
+    "desc": "easuring range \t-50°C ... +600°C (-58°F ... +1112°F)\nMeasuring accuracy < 0°C \t±3°\nMeasuring accuracy > 0°C \t±1,5°\nDiscreteness \t0,1°С (0.1°F)\nRepeatability \t1°C (1%)\nResponse time \t0,5 s\nEmissivity (preset) \t0,95\nDistance to the object : measuring range \t12 : 1\nOperating temperature range (humidity) \t0 ... +40°С (10%-90% RH)\nBattery type \t2 x 1,5V ААА\nWeight \t0,116 kg ",
+    "name_ar": "",
+    "desc_ar": "",
+    "imgs": [
+     "images/p-mxkhqxcca5kt-0-mxkhraqe.png"
+    ],
+    "sub": "measuring"
    }
   ]
  },
